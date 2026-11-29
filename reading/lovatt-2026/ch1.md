@@ -49,19 +49,74 @@ Back to: [Top](#)
 
 ## 1.3. Three levels of a business or organisation
 
+An organisation is a system.
 
+Or rather, an organisation consists of three inter-related systems:
+- a business system
+- an information system
+- an IT system.
+
+A business system presents services through external interfaces to customers and partner organisations. An organisation does things to achieve its aims and objectives.
+
+An information system is a hybrid of human-managed processes and computer systems that manage business information.
+
+An IT system is a combination of hardware and software that handles data and information.
+
+A solution architect designs systems at all these levels.
 
 Back to: [Top](#)
 
 ## 1.4. Aligning solutions with business and IT strategy
 
+VMOST analysis is a technique for strategic planning that is used by solution architects to ensure that the systems (solutions) they design are aligned across all levels. 
+
+When a solution architect undertakes a VMOST analysis, she proceeds in five successive stages:
+- Vision
+- Mission
+- Objectives
+- Strategy
+- Tactics
+
 Back to: [Top](#)
 
 ## 1.5. Typical activities involved in solution architecture
 
+Organising the process
+
+Interacting with stakeholders
+
+Building models
+
+Analysing the problem and recommending solution options (Analysing and selecting)
+
+Advising the business about the solution (Providing specialist advice)
+
+Governing the delivery (participating on governance of the delivery of the solution)
+
 Back to: [Top](#)
 
 ## 1.6. What solution architecture aims to deliver
+
+A solution architect produces three primary outputs:
+- a design with sufficient detail to be implemented
+- a plan or roadmap for the delivery of the solution to the business
+- an estimate of the cost of technological change.
+
+Supporting documents/artifacts:
+- solution architecture inputs
+  - solution vision statement
+  - architecture initiation document
+  - business requirements catalogue
+  - background documentation
+- intermediate work products
+- deliverable (outputs)
+  - logical design
+  - delivery roadmap
+  - business case
+  - solution technology definition
+
+
+
 
 Back to: [Top](#)
 
