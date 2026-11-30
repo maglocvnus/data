@@ -14,15 +14,16 @@ Contents:
 
 ## 1.1. Architecture
 
-`ISO/IEC/IEEE 42010` (*Systems and software engineering – Architecture description*) is an international standard for architecture descriptions of systems:
-- **Architecture** refers to the inherent structure and behaviour of a **system** (which may be present as a result of design and/or evolution).
-- An **architectural description** is a document describing the architecture (structure and behaviour) of a system.
+`ISO/IEC/IEEE 42010` – *Systems and software engineering: architecture description*
+- an international standard for architecture descriptions of systems
+- **architecture** – the inherent structure and behaviour of a **system** (a result of design or evolution)
+- **architectural description** – a document describing a system’s underlying architecture.
 
-In other words:
-- Every system has an (inherent, abstract) architecture, involving:
-  - (external) **behaviour** – what the system does (in its environment); its functionality; what its effects are;
-  - (internal) **structure** – how the system does what it does; what its components (sub-systems) are, and how they interact
-- This architecture can be documented (or ‘modelled’) – **conceptually**, **logically**, and **physically**.
+Every system has an (inherent, abstract) architecture, involving:
+  - (external) **behaviour** – what the system does (in its environment); its functionality; what its effects are
+  - (internal) **structure** – how the system does what it does; what its components (sub-systems) are, and how they interact.
+
+This architecture can be documented (or ‘modelled’) at three different levels – **conceptual**, **logical**, **physical**.
 
 A system can suffer from (behavioural) **problems** – either it does the wrong thing, or it does the right thing badly. Problems can involve **issues**, **risks** and **opportunities**.
 
