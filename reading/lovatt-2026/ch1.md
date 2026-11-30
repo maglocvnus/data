@@ -104,19 +104,23 @@ A solution architect produces three primary outputs:
 
 Supporting documents/artifacts:
 - solution architecture inputs
-  - solution vision statement
-  - architecture initiation document
-  - business requirements catalogue
-  - background documentation
+  
 - intermediate work products
-- deliverable (outputs)
-  - logical design
-  - delivery roadmap
-  - business case
-  - solution technology definition
 
+### 1.6.1. Inputs
 
+- solution vision statement
+- architecture initiation document
+- business requirements catalogue
+- background documentation
 
+### 1.6.2. Deliverables
+
+Solution architects produce four different kinds of output to be used by other parts of the organisation:
+- a **logical solution design** – a detailed future-state design (model, architecture) of the proposed system (solution), including all components and interfaces
+- a **delivery roadmap** – a high-level plan for building (delivering) the proposed system (solution), based on a `gap analysis` of current-state and future-state
+- a **business case** – a record of the design decisions made, including discussion of alternatives
+- a **solution technology definition** – a list of the (existing and new) IT items that will be needed to deliver (deploy, implement) the proposed system (solution).
 
 Back to: [Top](#)
 
