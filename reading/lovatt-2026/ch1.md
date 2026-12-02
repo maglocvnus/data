@@ -110,7 +110,34 @@ A solution architect manages timescales:
 
 ### 1.5.2. Interacting with system stakeholders
 
-Building models
+A solution architect is responsible for identifying the right stakeholders within the business, so that all business requirements are included from the outset.
+
+A solution architect is responsible for facilitating communication with and between stakeholders, for purposes of:
+- information – typically one-way, to ensure that everyone is aware of developments
+- consultation – two-way, to ensure that all relevant business expertise is captured and recorded
+- accountability – to record the approval of decisions by authorised and verified stakeholders
+- responsibility – allocating tasks to individuals and teams, and tracking deadlines and completion 
+
+A **RACI matrix** is often used to organise stakeholders and activities, as both a summary and a checklist:
+- rows represent activities
+- columns represent stakeholders
+- a stakeholder can be either:
+  - R: responsible for performing the activity
+  - A: (singularly) accountable for the success of the activity
+  - C: consulted during the activity
+  - I: informed of the progress and outcome of the activity.
+
+A solution architect may organise key stakeholders into a **design authority** (DA) for the system being designed.
+- responsible for making decisions within its terms of reference
+- facilitating discussion
+- promoting understanding
+- contributing to the overall governance of the design process.
+
+Governance?
+
+
+
+### Building models
 
 Analysing the problem and recommending solution options (Analysing and selecting)
 
