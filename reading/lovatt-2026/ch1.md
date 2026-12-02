@@ -82,9 +82,33 @@ Back to: [Top](#)
 
 ## 1.5. Typical activities involved in solution architecture
 
-Organising the process
+Every system has **stakeholders** – all the individuals, teams and organisations that have an **interest** in the system.
 
-Interacting with stakeholders
+A solution architect starts with a business problem and designs a system to solve it.
+
+A senior solution architect starts with a complex business problem and coordinates the design of a complex system to solve it. 
+This typically involves breaking the complex problem down into simpler problems, and then delegating each one to a solution architect.
+
+A solution architect undertakes the following activities:
+- organising the system design process
+- interacting with system stakeholders
+- building models
+- analysing the problem and recommending solution options
+- advising the business about the solution
+- governing the delivery.
+
+### 1.5.1. Organising the system design process
+
+A solution architect is a bit like a project manager, since the design of a system can be approached as a kind of project.
+- A solution architect manages system design, and then a project manager manages the delivery of the designed system.
+
+A solution architect manages timescales:
+- estimating and setting the duration of phases, eg. the discovery phase which precedes the business sign-off to start the solution architecture process
+- agreeing dates and sequences of events, meetings and deliverables, and who will review them
+- handling any delays
+- controlling the scope of the system.
+
+### 1.5.2. Interacting with system stakeholders
 
 Building models
 
@@ -93,6 +117,7 @@ Analysing the problem and recommending solution options (Analysing and selecting
 Advising the business about the solution (Providing specialist advice)
 
 Governing the delivery (participating on governance of the delivery of the solution)
+
 
 Back to: [Top](#)
 
