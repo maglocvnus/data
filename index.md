@@ -21,6 +21,7 @@
 - data [stewards](s/stewards.md)
 - [strangler fig](s/strangler-fig.md)
 - [structured programming](s/structured-programming.md)
+- [target operating models](t/target-operating-models.md) (TOMs)
 - [Transmission Control Protocol](t/TCP.md) (TCP)
 
 
