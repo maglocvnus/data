@@ -133,13 +133,17 @@ A solution architect may organise key stakeholders into a **design authority** (
 - promoting understanding
 - contributing to the overall governance of the design process.
 
-Governance?
+A key stakeholder for any system is the **business sponsor** – the individual who is ultimately accountable for the system’s success; a senior manager or director with sufficient authority to command the necessary finance and resources.
+
+The business sponsor may delegate much of her work to the design authority. The DA makes most decisions but can escalate some to the business sponsor.
+
+The aim of solution architecture governance is to ensure that the design meets the needs of the business, that resources will be used efficiently during delivery, and that operational disruption will be minimised.
+
+### 1.5.3. Building models
 
 
 
-### Building models
-
-Analysing the problem and recommending solution options (Analysing and selecting)
+### Analysing the problem and recommending solution options (Analysing and selecting)
 
 Advising the business about the solution (Providing specialist advice)
 
