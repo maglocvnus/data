@@ -14,6 +14,7 @@
 - [modularisation](m/modularisation.md)
 - [partitions](p/partitions.md)
 - [performance tuning](p/performance-tuning.md)
+- [project initiation documents](p/project-initiation-documents.md) (PIDS)
 - data [quality](q/quality.md)
 - [service meshes](s/service-meshes.md)
 - the [software crisis](s/software-crisis.md)
