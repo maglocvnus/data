@@ -104,7 +104,25 @@ This code produces the following output:
 [1, 0, 2, 0, 0, 0, 1, 1, 0, 0, 2, 0, 0, 0, 0]
 ```
 
+### Training a naive Bayes spam classifier
 
+`training_span_docs` is a list of 2000 training documents, each of which list of words, giving 32,819 words in total:
+
+```
+[['go', 'until', 'jurong', 'point', 'crazy', 'available', 'only', 'in', 'bugis', 'n', 'great', 'world', 'la', 'e', 'buffet', 'cine', 'there', 'get', 'amore', 'wat'], ['ok', 'lar', 'joke', 'wif', 'u', 'oni'], ['free', 'entry', 'in', '2', 'a', 'wkly', 'comp', 'to', 'win', 'fa', 'cup', 'final', 'tkts', '21st', 'may', '2005', 'text', 'fa', 'to', '87121', 'to', 'receive', 'entry', 'question', 'std', 'txt', 'rate', 't', 'c', 's', 'apply', '08452810075over18', 's'], ...]
+```
+
+`training_doc_tokens` is the same 32,819 words as a single list of words.
+
+`training_docs` is the same 32,319 words, as a list of string documents.
+
+`training_labels` is a list of 2000 ones and zeros, one for each training document. A `1` denotes that the document is spam; a `0` that it is not spam.
+
+`test_span_docs` is a list of 100 training documents, each of which list of words, giving 1,638 words in total.
+
+`test_docs` is the same 1,638 words, as a list of string documents.
+
+`test_labels` is a list of 100 ones and zeros, one for each test document. A `1` denotes that the document is spam; a `0` that it is not spam.
 
 
 ----
