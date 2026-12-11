@@ -35,6 +35,26 @@ Note that the `preprocess_text()` function works as follows:
 ['i', 'love', 'fantastic', 'fly', 'fish', 'these', 'fly', 'fish', 'be', 'just', 'ok', 'so', 'maybe', 'i', 'will', 'find', 'another', 'few', 'fantastic', 'fish']
 ```
 
+### Bag-of-words feature vectors and feature dictionaries
+
+Another way of representing a bag-of-words dictionary is as a feature vector:
+
+```
+[2, 1, 2, 2, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+```
+
+Every number in the future vector records the number of times the relevant word occurs in the text the vector is derived from. Of course, a bag-of-words feature vector can only be understood against a corresponding feature dictionary, represented either as a list or as a dictionary:
+
+```
+['i', 'love', 'fantastic', 'fly', 'fish', 'these', 'be', 'just', 'ok', 'so', 'maybe', 'will', 'find', 'another', 'few']
+
+{'i': 0, 'love': 1, 'fantastic': 2, 'fly': 3, 'fish': 4, 'these': 5, 'be': 6, 'just': 7, 'ok': 8, 'so': 9, 'maybe': 10, 'will': 11, 'find': 12, 'another': 13, 'few': 14}
+```
+
+
+
+
+
 
 
 
