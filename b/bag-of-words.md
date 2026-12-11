@@ -118,11 +118,19 @@ This code produces the following output:
 
 `training_labels` is a list of 2000 ones and zeros, one for each training document. A `1` denotes that the document is spam; a `0` that it is not spam.
 
-`test_span_docs` is a list of 100 training documents, each of which list of words, giving 1,638 words in total.
+`test_spam_docs` is a list of 100 training documents, each of which list of words, giving 1,638 words in total.
 
 `test_docs` is the same 1,638 words, as a list of string documents.
 
 `test_labels` is a list of 100 ones and zeros, one for each test document. A `1` denotes that the document is spam; a `0` that it is not spam.
+
+1. Create a features dictionary from `training_doc_tokens`, containing 4,331 word-types – a bag-of-words.
+
+2. Convert each of the 2000 training documents in `training_spam_docs` into a 4331-dimensional vector of word counts – `training_vectors`.
+
+3. Convert each of the 100 test documents in `test_spam_docs` into a 4331-dimensional vector of word counts – `test_vectors`.
+
+
 
 
 ----
