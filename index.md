@@ -1,6 +1,7 @@
 # Maglocvnus does data
 
 - [API gateways](a/API-gateways.md)
+- [bag of words](b/bag-of-words.md) language models
 - [cryptography](c/cryptography.md)
 - [data sharing agreements](d/data-sharing-agreements.md)
 - [disk clusters](d/disk-clusters.md)
