@@ -1,40 +1,56 @@
 # Bag-of-words language models
 
+A bag-of-words language model is simply a frequency distribution over a vocabulary of word-types – a function from the vocabulary to the number of times each word-type occurs in the training corpus.
 
+A bag-of-words language model is also known as a unigram language model.
 
-### Bag-of-words dictionaries
-
-Given some training text, you can create a bag-of-words dictionary – this is a function from the text’s vocabulary to the number of times each word appears in the text.
-
-This can be implemented in Python as follows:
+You can create a bag-of-words language model as a Python dictionary:
 
 ```
 from preprocessing import preprocess_text
 
-def text_to_bow(some_text):
-  bow_dictionary = {}
-  tokens = preprocess_text(some_text)
-  for token in tokens:
-    if token in bow_dictionary:
-      bow_dictionary[token] += 1
+def bowModel(text):
+  model = {}
+  for token in preprocess_text(text):
+    if token in model:
+      model[token] += 1
     else:
-      bow_dictionary[token] = 1
-  return bow_dictionary
+      model[token] = 1
+  return model
 
-print(text_to_bow("I love fantastic flying fish. These flying fish are just ok, so maybe I will find another few fantastic fish..."))
-```
-This code produces the following bag-of-words dictionary as output:
-
-```
-{'i': 2, 'love': 1, 'fantastic': 2, 'fly': 2, 'fish': 3, 'these': 1, 'be': 1, 'just': 1, 'ok': 1, 'so': 1, 'maybe': 1, 'will': 1, 'find': 1, 'another': 1, 'few': 1}
+print(bowModel("I love fantastic flying fish. These flying fish are just ok, so maybe I will find another few fantastic fish..."))
 ```
 
-Note that the `preprocess_text()` function works as follows:
+Note that the input to the `bowModel` function is a simple text string, which is then normalised, stemmed and tokenised by the `preprocess_text()` function:
 
 ```
 > print(preprocess_text("I love fantastic flying fish. These flying fish are just ok, so maybe I will find another few fantastic fish..."))
 ['i', 'love', 'fantastic', 'fly', 'fish', 'these', 'fly', 'fish', 'be', 'just', 'ok', 'so', 'maybe', 'i', 'will', 'find', 'another', 'few', 'fantastic', 'fish']
 ```
+
+The bag-of-words language model looks like this:
+
+```
+{
+  'i': 2,
+  'love': 1,
+  'fantastic': 2,
+  'fly': 2,
+  'fish': 3,
+  'these': 1,
+  'be': 1,
+  'just': 1,
+  'ok': 1,
+  'so': 1,
+  'maybe': 1,
+  'will': 1,
+  'find': 1,
+  'another': 1,
+  'few': 1
+}
+```
+
+
 
 ### Bag-of-words feature vectors and feature dictionaries
 
