@@ -50,23 +50,19 @@ The bag-of-words language model looks like this:
 }
 ```
 
+Another way of understanding a bag-of-words language model over a vocabulary of *N* word-tokens is as a **vector** identifying a point in *N*-dimensional space.
 
-
-### Bag-of-words feature vectors and feature dictionaries
-
-Another way of representing a bag-of-words dictionary is as a feature vector:
+So, the Python dictionary above can be re-interpreted as the following 15-dimensional vector:
 
 ```
 [2, 1, 2, 2, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
 ```
 
-Every number in the future vector records the number of times the relevant word occurs in the text the vector is derived from. Of course, a bag-of-words feature vector can only be understood against a corresponding features dictionary, represented either as a list or as a dictionary:
+The value on the first dimension is the number of times the word-type `I` occurs in the text/corpus, the second dimension the number of times `love` occurs, etc.
 
-```
-['i', 'love', 'fantastic', 'fly', 'fish', 'these', 'be', 'just', 'ok', 'so', 'maybe', 'will', 'find', 'another', 'few']
+This kind of bag-of-words vector can be understood as a simple representation of the **meaning** of the text/corpus from which it is derived. 
 
-{'i': 0, 'love': 1, 'fantastic': 2, 'fly': 3, 'fish': 4, 'these': 5, 'be': 6, 'just': 7, 'ok': 8, 'so': 9, 'maybe': 10, 'will': 11, 'find': 12, 'another': 13, 'few': 14}
-```
+----
 
 The following Python code creates a bag-of-words features dictionary from a list of documents (strings):
 
@@ -120,9 +116,18 @@ This code produces the following output:
 [1, 0, 2, 0, 0, 0, 1, 1, 0, 0, 2, 0, 0, 0, 0]
 ```
 
+
+Every number in the future vector records the number of times the relevant word occurs in the text the vector is derived from. Of course, a bag-of-words feature vector can only be understood against a corresponding features dictionary, represented either as a list or as a dictionary:
+
+```
+['i', 'love', 'fantastic', 'fly', 'fish', 'these', 'be', 'just', 'ok', 'so', 'maybe', 'will', 'find', 'another', 'few']
+
+{'i': 0, 'love': 1, 'fantastic': 2, 'fly': 3, 'fish': 4, 'these': 5, 'be': 6, 'just': 7, 'ok': 8, 'so': 9, 'maybe': 10, 'will': 11, 'find': 12, 'another': 13, 'few': 14}
+```
+
 ### Training a naive Bayes spam classifier
 
-`training_span_docs` is a list of 2000 training documents, each of which list of words, giving 32,819 words in total:
+`training_span_docs` is a list of 2000 training documents, each of which is a list of words, giving 32,819 words in total:
 
 ```
 [['go', 'until', 'jurong', 'point', 'crazy', 'available', 'only', 'in', 'bugis', 'n', 'great', 'world', 'la', 'e', 'buffet', 'cine', 'there', 'get', 'amore', 'wat'], ['ok', 'lar', 'joke', 'wif', 'u', 'oni'], ['free', 'entry', 'in', '2', 'a', 'wkly', 'comp', 'to', 'win', 'fa', 'cup', 'final', 'tkts', '21st', 'may', '2005', 'text', 'fa', 'to', '87121', 'to', 'receive', 'entry', 'question', 'std', 'txt', 'rate', 't', 'c', 's', 'apply', '08452810075over18', 's'], ...]
@@ -140,7 +145,8 @@ This code produces the following output:
 
 `test_labels` is a list of 100 ones and zeros, one for each test document. A `1` denotes that the document is spam; a `0` that it is not spam.
 
-1. Create a features dictionary from `training_doc_tokens`, containing 4,331 word-types – a bag-of-words.
+
+1. Derive a features dictionary from `training_doc_tokens`, containing 4,331 word-types – a bag-of-words.
 
 2. Convert each of the 2000 training documents in `training_spam_docs` into a 4331-dimensional vector of word counts – `training_vectors`.
 
