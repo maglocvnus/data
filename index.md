@@ -13,6 +13,7 @@
 - [Internet Protocol](i/IP.md) (IP)
 - [microservice architectures](m/microservice-architectures.md)
 - [modularisation](m/modularisation.md)
+- business [motivation models](m/motivation-models.md)
 - [partitions](p/partitions.md)
 - [performance tuning](p/performance-tuning.md)
 - [project initiation documents](p/project-initiation-documents.md) (PIDS)
